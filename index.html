@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Walter White</title>
+  <meta name="description" content="Help save Walter White. A good man, a great father, and a teacher fighting cancer. Please donate to help with his medical bills." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1 class="site-title">SAVE WALTER WHITE</h1>
+      <p class="tagline">A good man. A great teacher. A loving father. Fighting cancer.</p>
+    </header>
+
+    <div class="content">
+      <div class="main-column">
+        <div class="hero">
+          <div class="hero-photo">
+            <div class="photo-frame">
+              <div class="photo-placeholder" role="img" aria-label="Photo of Walter White smiling with his family">
+                <span>Walter White</span>
+                <small>(family photo)</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-text">
+            <h2>My dad is a hero.</h2>
+            <p>
+              Hi, my name is Walter White Jr. and my dad is the greatest. He is
+              a high school chemistry teacher who has dedicated his whole life to
+              helping kids and our family. Now he needs <em>our</em> help.
+            </p>
+            <p>
+              My dad has lung cancer. The doctors say the treatments could cost
+              more than my family can afford. He never smoked a day in his life.
+              He doesn't deserve this. He's the smartest and kindest person I
+              know.
+            </p>
+            <p class="ask">
+              Please, anything you can give will help. Even a dollar makes a
+              difference. Help us save Walter White.
+            </p>
+          </div>
+        </div>
+
+        <section class="story">
+          <h3>His Story</h3>
+          <p>
+            My dad has spent his whole life giving to other people. He's the
+            teacher who stays late to help a student who's struggling. He's the
+            dad who never misses anything. He works two jobs and he never
+            complains, not once.
+          </p>
+          <p>
+            When he got diagnosed, the first thing he worried about wasn't
+            himself, it was us. My mom is pregnant with my baby sister and I have
+            cerebral palsy. He's always taken care of all of us and now I want to
+            do something to take care of him.
+          </p>
+          <p>
+            That's why I built this website. I know there are good people out
+            there. If everybody gives just a little, together we can give my dad
+            the treatment he needs and the chance he deserves.
+          </p>
+          <p class="signature">— Walter White Jr.</p>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <div class="donate-box">
+          <h3>Donate Now</h3>
+          <p class="donate-pitch">Every dollar helps pay for life-saving treatment.</p>
+
+          <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <p class="progress-text">
+            <strong id="raisedAmount">$0</strong> raised of
+            <strong id="goalAmount">$737,000</strong> goal
+          </p>
+
+          <form id="donateForm" class="donate-form" novalidate>
+            <label for="amount">Amount (USD)</label>
+            <div class="amount-buttons">
+              <button type="button" class="amount-btn" data-amount="10">$10</button>
+              <button type="button" class="amount-btn" data-amount="25">$25</button>
+              <button type="button" class="amount-btn" data-amount="50">$50</button>
+              <button type="button" class="amount-btn" data-amount="100">$100</button>
+            </div>
+            <div class="custom-amount">
+              <span class="dollar">$</span>
+              <input
+                type="number"
+                id="amount"
+                name="amount"
+                min="1"
+                step="1"
+                placeholder="Other amount"
+                inputmode="numeric"
+              />
+            </div>
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Optional" />
+
+            <label for="message">Message of Support</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              placeholder="Leave Walter a note of encouragement"
+            ></textarea>
+
+            <button type="submit" class="donate-submit">Donate</button>
+            <p class="secure-note">🔒 Secure donation</p>
+          </form>
+        </div>
+
+        <div class="messages-box">
+          <h3>Messages of Support</h3>
+          <ul id="messagesList" class="messages-list">
+            <li>
+              <strong>Skyler</strong>
+              <span>We love you. You're going to beat this.</span>
+            </li>
+            <li>
+              <strong>Hank</strong>
+              <span>Hang in there, buddy. We've got your back.</span>
+            </li>
+            <li>
+              <strong>A former student</strong>
+              <span>Best chemistry teacher I ever had. Get well soon, Mr. White.</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>
+        SaveWalterWhite.com &mdash; created with love by his son. Thank you for
+        your kindness.
+      </p>
+      <p class="disclaimer">
+        This is a fan-made tribute website inspired by the television series
+        <em>Breaking Bad</em>. It is for entertainment purposes only and does
+        not collect real donations.
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
