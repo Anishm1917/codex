@@ -1,0 +1,48 @@
+[
+  {
+    "leader": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "signature": "sig-buy-bonk-1",
+    "slot": 250000001,
+    "timestamp_ms": 1716000000000,
+    "token_mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "token_symbol": "BONK",
+    "side": "buy",
+    "sol_amount": 2.0,
+    "token_amount": 1000000.0
+  },
+  {
+    "leader": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "signature": "sig-buy-wif-1",
+    "slot": 250000050,
+    "timestamp_ms": 1716000020000,
+    "token_mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "token_symbol": "WIF",
+    "side": "buy",
+    "sol_amount": 1.0,
+    "token_amount": 500.0
+  },
+  {
+    "leader": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "signature": "sig-sell-bonk-half",
+    "slot": 250000400,
+    "timestamp_ms": 1716000120000,
+    "token_mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "token_symbol": "BONK",
+    "side": "sell",
+    "sol_amount": 2.0,
+    "token_amount": 500000.0,
+    "leader_fraction": 0.5
+  },
+  {
+    "leader": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "signature": "sig-sell-wif-all",
+    "slot": 250000800,
+    "timestamp_ms": 1716000240000,
+    "token_mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "token_symbol": "WIF",
+    "side": "sell",
+    "sol_amount": 0.6,
+    "token_amount": 500.0,
+    "leader_fraction": 1.0
+  }
+]

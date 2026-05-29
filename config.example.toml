@@ -1,0 +1,30 @@
+# copytrade configuration — copy to `config.toml` and edit.
+
+# Leader wallets to copy (base58 pubkeys). Leave empty to copy every wallet seen
+# in the event stream (useful for back-testing a single recorded leader).
+leaders = [
+  # "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+]
+
+[strategy]
+# Buy sizing: "fixed" | "proportional" | "equity_pct"
+sizing_mode      = "fixed"
+fixed_sol        = 0.25   # SOL per buy when sizing_mode = "fixed"
+scale            = 0.10   # multiplier on leader size when "proportional"
+equity_pct       = 0.05   # fraction of equity per buy when "equity_pct"
+
+min_leader_sol     = 0.10 # ignore leader buys smaller than this (dust filter)
+max_position_sol   = 1.00 # hard cap of SOL deployed per token
+max_open_positions = 20   # max distinct tokens held at once
+mirror_sell_fraction = true # sell the same % of our bag that the leader exits
+
+[execution]
+start_sol        = 10.0   # starting paper balance
+slippage_bps     = 100.0  # assumed adverse slippage (100 bps = 1%)
+fee_bps          = 25.0   # DEX/swap fee on notional
+priority_fee_sol = 0.0005 # flat priority/tx fee per fill
+
+# Only used with the `live-monitor` feature.
+[monitor]
+# ws_url   = "wss://api.mainnet-beta.solana.com"
+# http_url = "https://api.mainnet-beta.solana.com"

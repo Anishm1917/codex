@@ -1,0 +1,45 @@
+[package]
+name = "copytrade"
+version = "0.1.0"
+edition = "2021"
+description = "Speed-first Solana memecoin copy-trading bot (paper-trading engine with a pluggable live executor)"
+license = "MIT"
+default-run = "copytrade"
+
+[[bin]]
+name = "copytrade"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal", "fs", "io-util"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+anyhow = "1"
+thiserror = "1"
+clap = { version = "4", features = ["derive"] }
+async-trait = "0.1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Optional: real-time Solana monitoring over JSON-RPC WebSocket (`logsSubscribe`).
+# Kept behind a feature flag so the default build + test loop stays lean and fast.
+tokio-tungstenite = { version = "0.24", features = ["rustls-tls-native-roots"], optional = true }
+futures-util = { version = "0.3", optional = true }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"], optional = true }
+url = { version = "2", optional = true }
+
+[features]
+default = []
+# Enables the live Solana WebSocket monitor (requires network + an RPC endpoint).
+live-monitor = ["dep:tokio-tungstenite", "dep:futures-util", "dep:reqwest", "dep:url"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "test-util"] }
+
+[profile.release]
+# Speed-first: aggressive optimization for the latency-sensitive hot path.
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"

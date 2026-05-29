@@ -1,0 +1,9 @@
+/target
+**/*.rs.bk
+Cargo.lock.orig
+.env
+*.log
+# Never commit secrets / wallet keys
+*.key
+*keypair*.json
+secrets.toml
